@@ -1,0 +1,26 @@
+{
+    "name": "bagisto/khalti",
+    "license": "MIT",
+    "description": "Khalti (ePayment KPG-2) payment gateway for Bagisto.",
+    "authors": [
+        {
+            "name": "Bagisto",
+            "email": "support@bagisto.com"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Webkul\\Khalti\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Webkul\\Khalti\\Providers\\KhaltiServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}
